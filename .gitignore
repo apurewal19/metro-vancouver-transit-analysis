@@ -1,0 +1,21 @@
+# Raw downloads are large (GTFS ~16 MB zipped / ~105 MB unzipped, census ~12 MB).
+# Download links are in data/DATA_NOTES.md and src/fetch_geo.py.
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tool caches
+.ruff_cache/

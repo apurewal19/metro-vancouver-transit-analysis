@@ -1,0 +1,26 @@
+city,population_2021,stops,pct_stops_frequent_allday_weekday,pct_stops_frequent_allday_sunday,pct_residents_within_400m_frequent_weekday,pct_residents_within_400m_frequent_sunday,pct_peak_frequent_stops_still_frequent_evening,median_ratio_evening_to_peak,pct_stops_last_departure_before_10pm,pct_stops_no_sunday_service
+Vancouver,662248,1668,58.2,46.0,85.0,78.7,70.4,0.65,1.4,1.1
+Surrey,568322,1430,32.9,24.8,43.3,34.6,59.8,0.67,17.8,7.7
+Burnaby,249125,929,33.5,24.2,63.5,58.0,57.5,0.67,3.7,0.2
+Richmond,209937,722,29.8,18.7,50.2,32.1,56.8,0.7,17.9,13.9
+Coquitlam,148625,571,20.0,13.0,35.0,28.6,43.7,0.67,3.9,3.9
+Langley (Township),132603,365,8.2,4.7,5.6,4.5,46.0,0.67,13.7,8.8
+Delta,108455,524,13.4,12.4,22.9,22.5,34.1,0.57,41.2,21.4
+Maple Ridge,90990,424,7.8,4.5,14.6,11.0,63.0,0.5,56.6,25.5
+North Vancouver (District),88168,405,14.1,11.4,24.6,19.4,24.8,0.52,10.6,3.5
+New Westminster,78916,256,31.6,32.8,72.0,75.5,44.3,0.67,1.6,1.6
+Port Coquitlam,61498,234,12.4,11.5,25.0,25.0,29.1,0.56,11.5,11.5
+North Vancouver (City),58120,164,47.6,36.6,73.8,71.8,74.7,0.62,5.5,4.3
+West Vancouver,44122,322,10.2,10.2,28.1,28.1,31.4,0.55,13.4,9.9
+Port Moody,33535,172,14.5,13.4,37.8,35.6,40.3,0.67,12.8,2.3
+Langley (City),28963,118,19.5,18.6,29.6,29.6,66.0,0.8,9.3,0.0
+White Rock,21939,112,17.0,9.8,48.8,48.8,79.2,0.5,55.4,3.6
+Pitt Meadows,19146,75,37.3,22.7,46.6,40.0,96.6,0.67,28.0,2.7
+Electoral Area A (UBC area),18612,69,49.3,47.8,69.1,69.1,84.8,0.52,2.9,1.4
+First Nations reserves,8556,24,29.2,29.2,28.7,28.7,88.9,0.59,16.7,4.2
+Bowen Island,4256,27,0.0,0.0,0.0,0.0,,0.67,100.0,0.0
+Anmore,2356,21,0.0,0.0,0.0,0.0,,0.5,47.6,0.0
+Tsawwassen,2256,24,4.2,4.2,0.0,0.0,100.0,1.0,0.0,0.0
+Lions Bay,1390,5,0.0,0.0,0.0,0.0,,1.0,0.0,0.0
+Belcarra,687,9,0.0,0.0,0.0,0.0,,0.53,0.0,0.0
+Outside Metro Vancouver,0,2,0.0,0.0,,,,0.0,50.0,100.0

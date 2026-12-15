@@ -1,0 +1,184 @@
+cluster,city,stop_name,population,das,area_km2,density,best_am_peak,best_evening,dist_to_frequent_m
+149,Surrey,Southbound 194 St @ 68 Ave,26634.0,31,3.8,6979.6,2.0,2.0,1012.7
+123,Surrey,Eastbound 64 Ave @ 142 St,16172.0,16,2.6,6257.8,4.0,2.7,1261.5
+85,Delta,Southbound 116 St @ 77A Ave,11390.0,17,2.4,4794.7,4.0,3.0,700.6
+107,Surrey,Westbound 64 Ave @ 124 St,11276.0,11,1.8,6265.0,0.0,0.0,828.4
+126,Surrey,Northbound 144 St @ 76 Ave,9048.0,8,1.6,5665.3,3.2,2.3,857.3
+50,Vancouver,Westbound W 2nd Ave @ Manitoba St,8739.0,1,0.4,21729.1,6.0,3.3,513.9
+10,Richmond,Southbound Garden City Rd @ Bennett Rd,8039.0,7,0.6,13849.4,5.5,3.0,722.7
+49,Vancouver,Southbound Nanaimo St @ E 1st Ave,7669.0,15,1.3,5944.9,5.0,3.0,675.3
+132,Surrey,Northbound 140 St @ 90 Ave,7317.0,11,1.3,5787.5,7.5,4.0,1078.3
+19,Vancouver,Westbound W 16 Ave @ Oak St,5676.0,11,0.5,11160.6,6.0,3.7,755.5
+160,Port Coquitlam,Eastbound Coquitlam Ave @ Wellington St,5664.0,7,1.0,5466.5,6.0,3.3,765.3
+62,Vancouver,Eastbound Wellington Ave @ Rupert St,5595.0,11,0.9,6309.6,4.0,2.0,513.4
+111,Surrey,Southbound 124 St @ 95 Ave,5594.0,7,1.0,5700.7,3.0,1.3,808.2
+172,Langley (City),Eastbound Michaud Cres @ 200 St,5445.0,6,0.7,8140.0,3.5,2.5,439.1
+109,Surrey,Northbound 124 St @ 78 Ave,5231.0,7,0.8,6353.1,1.0,0.0,738.2
+69,Burnaby,Westbound Lougheed Hwy @ Delta Ave,5191.0,3,0.6,8501.2,2.5,2.3,451.3
+93,Burnaby,Eastbound 10 Ave @ McBride Blvd,5165.0,7,1.0,5023.6,2.5,1.3,641.2
+112,Surrey,Westbound 96 Ave @ 132 St,5136.0,8,1.0,5174.6,4.5,3.0,677.2
+133,Surrey,Westbound 100 Ave @ 150 St,5079.0,5,0.5,9822.9,3.0,2.0,511.9
+92,Burnaby,Southbound Kingsway @ 12 Ave,4897.0,9,0.8,6499.0,4.5,2.7,814.6
+56,Burnaby,Eastbound Rumble St @ Arthur Ave,4778.0,6,0.7,6824.8,6.2,3.5,555.1
+147,Surrey,Northbound 168 St @ 60 Ave,4661.0,7,0.7,6382.6,2.0,2.3,1860.5
+146,Surrey,Northbound 152 St @ 28 Ave,4347.0,4,0.8,5759.5,1.8,1.2,676.2
+134,Surrey,Southbound 140 St @ 100 Ave,4231.0,3,0.4,10621.7,4.5,3.0,566.4
+90,New Westminster,Northbound 12 St @ Queens Ave,4225.0,4,0.5,8679.9,5.0,3.3,525.0
+57,Vancouver,Southbound Kerr St @ E 56 Ave,3956.0,5,0.7,6069.5,3.5,2.3,713.9
+34,Richmond,Eastbound Westminster Hwy @ No. 4 Rd,3835.0,2,0.3,12102.5,1.0,1.0,633.8
+183,Maple Ridge,Eastbound 124 Ave @ 223 St,3820.0,3,0.7,5558.3,3.5,1.0,738.6
+141,Coquitlam,Northbound Johnson St @ Durant Dr,3564.0,5,0.6,6441.1,4.0,4.3,545.2
+102,Burnaby,Westbound Halifax St @ Augusta Ave,3537.0,4,0.4,8526.0,4.5,2.0,1345.9
+15,Vancouver,Northbound Oak St @ Park Dr,3517.0,7,0.6,5939.6,4.5,4.0,652.8
+151,Surrey,Eastbound 84 Ave @ 160 St,3509.0,3,0.6,5402.1,0.0,0.0,712.9
+45,Vancouver,Westbound E 33 Ave @ Windsor St,3453.0,6,0.4,8303.0,5.5,3.5,423.3
+1,Richmond,Eastbound Moncton St @ Trites Rd,3302.0,4,0.6,6002.1,4.0,3.3,1408.0
+110,Delta,Eastbound 84 Ave @ 117B St,3159.0,5,0.6,5087.3,4.0,2.0,413.2
+164,Coquitlam,Eastbound Lincoln Ave @ Westwood St,3068.0,2,0.2,15476.4,2.0,1.3,513.1
+88,New Westminster,Eastbound Ewen Ave @ Jardine St,2975.0,2,1.0,3119.5,0.0,0.0,539.8
+76,Vancouver,Eastbound McGill St @ N Penticton St,2954.0,6,0.5,5834.8,6.2,3.3,593.9
+35,Richmond,Northbound No. 5 Rd @ McNeely Dr,2845.0,4,0.5,5564.2,2.0,0.3,548.7
+14,Richmond,Northbound Gilbert Rd @ Azure Rd,2834.0,1,0.4,6433.4,4.0,4.3,428.3
+13,Richmond,Southbound No. 1 Rd @ Tucker Ave,2776.0,3,0.3,8042.4,4.0,3.0,1268.4
+5,Richmond,Westbound Williams Rd @ Swift Lane,2736.0,4,0.6,4751.5,4.0,2.7,1049.7
+2,Richmond,Westbound Steveston Hwy @ Ransford Gate,2658.0,4,0.5,5390.8,2.5,2.3,328.7
+87,Delta,Northbound 116 St @ 88 Ave,2616.0,4,0.5,4782.0,3.8,2.0,1199.0
+52,North Vancouver (City),Westbound E Keith Rd @ St. Andrews Ave,2340.0,3,0.3,6948.4,1.5,2.3,478.2
+157,Port Coquitlam,Southbound Citadel Dr @ Fortress Dr,2283.0,4,0.4,5098.3,1.5,1.2,2286.8
+118,Coquitlam,Eastbound Austin Ave @ Marmont St,2246.0,4,0.3,8158.8,3.5,2.0,771.7
+178,Maple Ridge,Westbound 102 Ave @ 243 St,2220.0,1,0.5,4405.4,3.0,1.0,4884.6
+135,Surrey,Northbound 136 St @ Bentley Rd,2214.0,2,0.4,5065.0,8.0,2.2,410.2
+53,North Vancouver (District),Eastbound Keith Rd @ 3rd St,2133.0,2,0.1,28538.3,3.2,0.8,599.0
+145,Surrey,Westbound 24 Ave @ 164 St,2079.0,2,0.3,6736.0,1.8,1.2,815.1
+128,Surrey,Southbound 144 St @ 82 Ave,1952.0,2,0.4,5144.8,3.0,2.2,1397.6
+11,Richmond,Northbound Gilbert Rd @ Donald Rd,1882.0,3,0.1,13278.6,4.0,2.7,441.2
+3,Richmond,Southbound No. 3 Rd @ Goldstream Dr,1836.0,3,0.2,8303.4,4.0,2.3,1155.6
+8,Richmond,Northbound No. 1 Rd @ Youngmore Rd,1821.0,2,0.3,5700.5,4.0,3.0,819.3
+176,Langley (Township),Westbound 88 Ave @ 210 St,1794.0,2,0.4,4424.0,5.0,1.0,1696.8
+47,Vancouver,Southbound Main St @ E 18 Ave,1773.0,3,0.3,6981.1,0.0,0.0,469.2
+167,Coquitlam,Southbound Nestor St @ Tory Ave,1756.0,4,0.3,5957.4,2.0,1.3,533.0
+159,Coquitlam,Eastbound Kingsway Ave @ Burleigh Ave,1752.0,1,0.4,4358.1,11.0,4.7,705.2
+180,Maple Ridge,Southbound 225 St @ Brickwood Close,1746.0,3,0.4,4810.6,5.0,2.3,709.4
+169,Langley (Township),Westbound 29 Ave @ 270A St,1709.0,3,0.4,4743.2,0.0,0.0,14146.9
+89,New Westminster,Westbound Ewen Ave @ Fenton St,1680.0,2,0.3,5817.7,8.2,3.5,727.7
+175,Langley (Township),Westbound 66 Ave @ 20400 Block,1674.0,2,0.3,6683.8,3.2,3.0,603.7
+153,Surrey,Southbound 152 St @ 105 Ave,1627.0,1,0.1,11837.7,4.5,2.7,419.2
+158,Port Coquitlam,Eastbound Citadel Dr @ Castle Cres,1616.0,1,0.4,4579.1,3.0,2.0,2034.5
+166,Coquitlam,Northbound Pipeline Rd @ Glen Dr,1593.0,3,0.2,7396.9,2.0,1.3,736.1
+71,Burnaby,Northbound Gilmore Ave @ Parker St,1588.0,3,0.3,5515.5,4.0,2.0,606.7
+98,Burnaby,Westbound Government St @ Horne St,1549.0,1,0.2,7398.3,3.0,2.3,586.6
+114,Surrey,Westbound 108 Ave @ 130 St,1526.0,2,0.3,4736.9,9.5,3.0,752.0
+155,Surrey,Westbound 108 Ave @ 162 St,1506.0,3,0.3,4542.8,0.0,0.0,1454.4
+21,Electoral Area A (UBC area),Eastbound Thunderbird Blvd @ Eagles Dr,1470.0,2,0.1,17388.4,3.0,3.7,544.6
+116,Coquitlam,Westbound Lougheed Hwy @ 500 Block,1413.0,2,0.1,10029.9,3.8,2.5,519.5
+131,Surrey,Westbound 88 Ave @ 133A St,1388.0,2,0.2,7173.7,4.5,3.3,614.5
+31,Richmond,Westbound King Rd @ 11500 Block,1385.0,1,0.2,5654.4,5.5,3.0,681.3
+58,Vancouver,Eastbound Ashburn St @ Elliott St,1363.0,3,0.2,5708.5,4.0,2.0,720.9
+38,Vancouver,Northbound Cambie St @ W 61 Ave,1357.0,2,0.2,6007.9,3.5,3.3,411.6
+25,Electoral Area A (UBC area),Southbound Wesbrook Mall @ Iona Dr,1357.0,2,0.1,13509.1,11.2,3.8,515.7
+70,Vancouver,Southbound Rupert St @ E 3rd Ave,1347.0,2,0.2,5929.6,4.0,2.3,645.8
+51,North Vancouver (City),Eastbound E 3rd St @ St. Andrews Ave,1323.0,2,0.1,12212.8,4.0,2.7,477.4
+113,Delta,Northbound 116 St @ 94 Ave,1301.0,2,0.3,4898.9,5.5,2.8,567.1
+54,North Vancouver (City),Eastbound W Queens Rd @ Jones Ave,1292.0,2,0.3,4815.2,2.8,2.0,673.7
+23,Vancouver,Westbound W 16 Ave @ Blenheim St,1288.0,2,0.2,5557.5,7.5,2.8,468.7
+106,Surrey,Northbound 128 St @ 60 Ave,1245.0,1,0.3,4551.5,0.0,0.0,428.1
+33,Richmond,Southbound No. 4 Rd @ General Currie Rd,1241.0,1,0.2,7202.8,2.0,2.0,1132.4
+91,New Westminster,Northbound Griffiths Dr @ 10 Ave,1194.0,2,0.3,4419.9,7.5,2.0,514.8
+95,Burnaby,Westbound Edmonds St @ Humphries Ave,1184.0,2,0.2,4951.7,0.0,0.0,451.4
+84,North Vancouver (District),Westbound Lynn Valley Rd @ Allan Rd,1170.0,2,0.3,4601.5,5.5,3.2,642.7
+170,Langley (Township),Eastbound 32 Ave @ 27400 Block,1162.0,1,0.2,4706.8,5.0,5.0,14713.0
+120,Port Moody,Northbound Cecile Dr @ Cecile Place,1153.0,2,0.2,6172.3,4.0,3.0,743.4
+22,Vancouver,Westbound W 16 Ave @ Vine St,1148.0,2,0.2,5423.6,5.5,3.5,566.0
+72,Vancouver,Southbound Rupert St @ Parker St,1118.0,2,0.2,7090.4,4.2,2.3,619.9
+100,Burnaby,Westbound Beaverbrook Dr @ Centaurus Dr,1116.0,2,0.1,7953.1,5.8,2.8,678.6
+143,White Rock,Westbound Marine Dr @ Keil St,1108.0,2,0.2,5449.0,3.5,1.7,1440.5
+165,Port Coquitlam,Northbound Coast Meridian Rd @ Apel Dr,1082.0,2,0.2,5244.4,5.2,3.2,1267.1
+74,Burnaby,Westbound Dundas St @ N Springer Ave,1075.0,2,0.2,4773.6,2.0,1.0,448.3
+16,Vancouver,Northbound Dunbar St @ W 31 Ave,1021.0,2,0.2,5019.2,5.0,3.3,654.6
+142,Surrey,Northbound King George Blvd @ 8th Ave,975.0,1,0.2,6271.4,0.0,0.0,3970.4
+86,Delta,Westbound 84 Ave @ Delsom Cres,962.0,1,0.2,5742.9,3.5,2.0,2451.9
+96,Burnaby,Westbound Kingsway @ Gilley Ave,953.0,2,0.2,5485.8,0.0,0.0,414.3
+124,Surrey,Eastbound 64 Ave @ 138 St,936.0,1,0.2,5808.5,3.5,2.3,563.8
+28,Richmond,Northbound Shell Rd @ Maddocks Rd,927.0,1,0.2,4613.8,0.5,1.0,440.5
+125,Surrey,Westbound 72 Ave @ 150 St,914.0,1,0.1,9296.0,0.0,0.0,457.6
+42,Vancouver,Southbound Cambie St @ W 54 Ave,869.0,1,0.1,13310.4,3.5,3.7,595.4
+29,Richmond,Southbound Seacote Rd @ Seaport Ave,862.0,2,0.2,4673.4,2.8,1.5,403.7
+119,Coquitlam,Westbound Foster Ave @ Fairview St,859.0,1,0.2,4825.0,2.0,2.0,579.9
+59,Vancouver,Westbound E 49 Ave @ Arlington St,856.0,1,0.1,6105.4,0.0,0.0,451.5
+37,Richmond,Northbound Garden City Rd @ Capstan Way,841.0,1,0.2,4380.9,5.0,2.0,412.4
+6,Richmond,Northbound Gilbert Rd @ Broadmoor Blvd,841.0,1,0.1,5963.3,0.0,0.0,1096.6
+30,Richmond,Southbound No. 4 Rd @ Glendower Gate,840.0,1,0.1,5686.5,2.0,2.0,476.9
+104,North Vancouver (District),Eastbound Mt Seymour Parkway @ Parkgate Ave,833.0,1,0.1,6333.6,8.0,3.3,1455.9
+36,Richmond,Northbound No. 4 Rd @ Odlin Rd,832.0,1,0.2,5535.7,0.0,0.0,415.7
+27,Delta,Eastbound 48 Ave @ Laidlaw St,808.0,1,0.2,5192.1,1.5,0.3,476.4
+46,Vancouver,Westbound E 33 Ave @ Argyle St,800.0,1,0.1,8247.0,8.0,5.3,413.1
+148,Surrey,Westbound Fraser Hwy @ 184 St,791.0,1,0.2,4716.9,0.0,0.0,589.4
+161,Port Coquitlam,Southbound Oxford St @ Coquitlam Ave,742.0,1,0.1,8897.9,3.5,2.0,441.9
+182,Maple Ridge,Northbound 207 St @ 117 Ave,728.0,1,0.1,5545.3,2.0,1.0,503.7
+179,Maple Ridge,Northbound 236 St @ 112B Ave,722.0,1,0.1,5758.5,3.0,1.0,2607.4
+171,Langley (Township),Westbound 48 Ave @ 221 St,720.0,1,0.1,8785.4,5.0,5.7,3387.8
+173,Langley (City),Northbound 206 St @ 5400 Block,715.0,1,0.1,12133.6,1.0,1.0,593.0
+117,Coquitlam,Southbound Marmont St @ Walls Ave,703.0,1,0.1,5085.8,2.0,2.3,690.2
+44,Vancouver,Northbound Fraser St @ E 54 Ave,688.0,1,0.1,5897.6,4.0,4.7,422.6
+150,Surrey,Westbound Fraser Hwy @ 182 St,680.0,1,0.1,7813.6,0.0,0.0,521.2
+162,Port Coquitlam,Northbound Shaughnessy St @ Dorset Ave,678.0,1,0.1,4709.8,7.0,3.3,715.2
+81,North Vancouver (City),Southbound Mountain Hwy @ E 17 St,664.0,1,0.1,6300.3,5.0,3.0,881.4
+168,Coquitlam,Southbound Pinetree Way @ Bobcat Place,660.0,1,0.1,4904.9,4.5,2.3,657.4
+40,Vancouver,Northbound Fraser St @ E 56 Ave,660.0,1,0.1,10355.7,4.0,4.7,519.3
+144,White Rock,Eastbound Russell Ave @ Finlay St,659.0,1,0.1,5478.9,6.0,3.0,578.7
+105,North Vancouver (District),Northbound Mt Seymour Rd @ Hamber Place,656.0,1,0.1,5781.4,8.0,2.7,902.0
+94,Burnaby,Southbound Salisbury Ave @ Imperial St,654.0,1,0.1,4677.3,4.0,2.3,452.3
+129,Surrey,Northbound 132 St @ 82A Ave,654.0,1,0.1,4952.0,4.5,3.3,655.8
+130,Surrey,Eastbound 88 Ave @ 144 St,652.0,1,0.1,4726.3,5.5,3.3,1164.8
+64,Burnaby,Northbound Patterson Ave @ Moscrop St,651.0,1,0.1,4552.9,3.5,2.3,406.4
+39,Vancouver,Northbound Fraser St @ E 60 Ave,637.0,1,0.1,5190.8,4.5,4.7,408.7
+60,Vancouver,Northbound Elliott St @ E 46 Ave,633.0,1,0.1,7191.2,3.5,2.0,425.1
+61,Vancouver,Eastbound E 45 Ave @ Doman St,630.0,1,0.1,7383.9,4.0,2.3,430.9
+7,Richmond,Southbound No. 2 Rd @ Colville Rd,626.0,1,0.1,4660.2,4.0,2.7,1044.5
+83,North Vancouver (District),Eastbound E 29 St @ William Ave,605.0,1,0.1,4612.9,3.0,3.7,591.4
+9,Richmond,Southbound Gilbert Rd @ 8200 Block,597.0,1,0.1,4764.1,4.0,2.7,941.7
+67,Vancouver,Southbound Rupert St @ E 16 Ave,596.0,1,0.1,6904.9,4.0,2.3,524.9
+63,Vancouver,Northbound Earles St @ Euclid Ave,580.0,1,0.1,9431.9,4.5,2.7,493.6
+43,Vancouver,Northbound Knight St @ E 53 Ave,571.0,1,0.1,6790.2,8.0,4.0,425.3
+154,Surrey,Southbound 156 St @ 110 Ave,565.0,1,0.1,4701.6,4.5,4.0,702.2
+68,Burnaby,Northbound Boundary Rd @ Dominion St,554.0,1,0.1,8290.5,4.0,3.0,636.0
+18,Vancouver,Northbound Macdonald St @ W 22 Ave,553.0,1,0.1,5115.5,6.5,4.7,516.4
+41,Vancouver,Southbound Fraser St @ E 55 Ave,553.0,1,0.1,8628.1,4.0,4.3,414.5
+66,Vancouver,Northbound Nanaimo St @ E 17 Ave,553.0,1,0.1,5393.3,5.0,3.3,503.1
+156,Pitt Meadows,Eastbound 122 Ave @ 189A St,551.0,1,0.1,4352.1,2.0,1.7,702.1
+73,Vancouver,Westbound Adanac St @ Skeena St,537.0,1,0.1,6640.2,9.0,4.0,402.0
+80,North Vancouver (District),Eastbound Carnation St @ Berkley Rd,534.0,1,0.1,5001.8,6.0,4.0,1071.8
+174,Langley (City),Westbound Douglas Cres @ 207 St,523.0,1,0.1,8416.6,7.5,5.3,469.6
+32,Richmond,Northbound No. 4 Rd @ Dayton Ave,517.0,1,0.1,6662.0,2.0,2.0,1336.4
+127,Surrey,Northbound 132 St @ 78A Ave,515.0,1,0.1,7169.1,4.5,3.3,494.5
+77,Burnaby,Eastbound Eton St @ N Gilmore Ave,514.0,1,0.1,4829.5,2.0,1.0,695.7
+152,Surrey,Southbound 156 St @ 92 Ave,512.0,1,0.1,4380.5,3.0,1.0,556.7
+82,North Vancouver (City),Eastbound E 29 St @ Tempe Glen Dr,511.0,1,0.1,4469.3,3.0,3.7,492.9
+103,Burnaby,Northbound Sperling Ave @ Curtis St,502.0,1,0.1,4565.4,2.5,2.0,527.1
+101,Burnaby,Eastbound Forest Grove Dr @ Birch Grove Place,493.0,1,0.1,4342.3,2.0,2.0,872.7
+97,Burnaby,Southbound Cariboo Rd @ 7600 Block,489.0,1,0.1,4560.0,3.0,1.7,1327.8
+55,Delta,Eastbound Hwy 10 @ 62 St,486.0,1,0.1,4564.7,3.0,2.0,669.6
+20,Vancouver,Eastbound W 16 Ave @ Crown St,486.0,1,0.1,4795.4,0.0,0.0,436.7
+26,Vancouver,Eastbound W 2nd Ave @ Fir St,483.0,1,0.0,30609.0,3.5,3.3,441.2
+79,North Vancouver (District),Westbound Old Dollarton Rd @ Riverside Dr,482.0,1,0.1,4381.6,8.5,3.3,804.4
+65,Burnaby,Northbound Smith Ave @ Linwood St,476.0,1,0.1,8047.0,4.0,3.0,565.9
+75,Burnaby,Eastbound Eton St @ N Madison Ave,472.0,1,0.1,5796.5,2.0,1.0,538.2
+115,New Westminster,Westbound Hospital St @ Blair Ave,470.0,1,0.1,6758.3,5.0,3.3,633.3
+122,White Rock,Eastbound Marine Dr @ 15000 Block,466.0,1,0.1,5219.8,3.5,4.7,581.3
+17,Vancouver,Southbound Dunbar St @ W 31 Ave,457.0,1,0.1,4345.4,0.0,0.0,823.6
+177,Langley (Township),Southbound 212 St @ 92 Ave,441.0,1,0.1,5134.5,5.0,1.0,1821.6
+181,Maple Ridge,Westbound Hammond Rd @ 20200 Block,439.0,1,0.1,4591.3,4.0,2.0,570.9
+136,Coquitlam,Northbound Hickey Dr @ Latimer Ave,433.0,1,0.1,4912.4,4.0,2.0,1575.1
+12,Richmond,Southbound No. 1 Rd @ Moresby Dr,413.0,1,0.1,4910.6,4.0,3.0,586.6
+78,Burnaby,Northbound N Boundary Rd @ Trinity St,410.0,1,0.1,5861.6,2.0,1.0,895.6
+99,Burnaby,Southbound Douglas Rd @ Dominion St,407.0,1,0.1,7690.8,4.5,3.7,459.4
+24,Vancouver,Westbound W Broadway @ Burrard St,372.0,1,0.0,11053.8,5.0,4.3,402.0
+140,Coquitlam,Eastbound Falcon Dr @ Peregrine Place,372.0,1,0.0,7975.8,4.0,4.7,686.8
+163,Port Coquitlam,Northbound Cedar Dr @ Pinemont Ave,362.0,1,0.1,4321.6,7.5,3.0,2119.3
+137,Coquitlam,Westbound Chilko Dr @ Nadina Dr,356.0,1,0.1,4862.3,3.5,2.0,711.4
+138,Coquitlam,Southbound Lansdowne Dr @ Mccoomb Dr,353.0,1,0.1,6737.0,4.0,4.7,621.2
+48,Vancouver,Eastbound W Broadway @ Columbia St,317.0,1,0.0,7711.7,0.0,0.0,450.3
+108,Delta,Southbound Scott Rd @ 70 Ave,275.0,1,0.1,4339.4,0.0,0.0,411.8
+139,Coquitlam,Southbound Falcon Dr @ 1100 Block,238.0,1,0.0,5816.3,4.0,4.7,697.4
+121,Port Moody,Northbound College Park Way @ Oxford Dr,224.0,1,0.0,8210.9,4.0,4.0,542.7
+4,Richmond,Northbound Railway Ave @ Hollymount Gate,218.0,1,0.0,5511.4,2.5,2.3,602.3

@@ -1,0 +1,12 @@
+# Code style settings. Format with:  ruff format .   Lint with:  ruff check .
+[tool.ruff]
+line-length = 110
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]  # the formatter handles line length; long chart titles are left whole
+
+[tool.ruff.lint.per-file-ignores]
+# The notebook adds src/ to sys.path in their first cell before importing from it.
+"*.ipynb" = ["E402"]

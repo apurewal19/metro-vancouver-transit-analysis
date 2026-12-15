@@ -1,0 +1,640 @@
+name,route_long_name,trips,first,last,daytype,mode
+10,Granville,180,04:00,25:35,weekday,Bus
+100,Marine Drive,219,04:14,25:51,weekday,Bus
+101,Lougheed Station/22nd St Station,86,05:20,24:59,weekday,Bus
+102,New West Station/Victoria  Hill,150,05:45,23:59,weekday,Bus
+103,New West Station/Quayside,150,05:35,24:05,weekday,Bus
+104,22nd St Station/Annacis Island,129,05:25,25:01,weekday,Bus
+105,New West Station/Uptown,72,05:40,24:06,weekday,Bus
+106,6th Street,203,04:53,26:17,weekday,Bus
+109,New West Station/Lougheed Station,67,05:05,26:00,weekday,Bus
+110,Lougheed Station/Metrotown Station,96,04:50,25:30,weekday,Bus
+112,12th Street,140,04:45,26:39,weekday,Bus
+116,North Fraser Way,126,05:33,23:15,weekday,Bus
+119,Kingsway,177,05:11,26:15,weekday,Bus
+123,Canada Way,185,04:40,26:12,weekday,Bus
+128,8th Avenue,123,05:24,25:40,weekday,Bus
+129,Patterson Station/Holdom Station,101,05:25,24:47,weekday,Bus
+130,Willingdon,173,05:19,25:35,weekday,Bus
+131,Hastings @ Gilmore/Kootenay Loop,46,06:00,21:59,weekday,Bus
+132,Capitol Hill/Hastings @ Gilmore,46,06:11,21:50,weekday,Bus
+133,Holdom Station/Edmonds Station,102,05:41,24:36,weekday,Bus
+134,Lake City Station/Brentwood Station,76,05:12,24:36,weekday,Bus
+136,Lougheed Station/Brentwood Station,75,05:24,24:44,weekday,Bus
+14,Hastings/UBC Exchange,181,02:59,25:40,weekday,Bus
+143,SFU Exchange/Burquitlam Station,123,06:01,19:39,weekday,Bus
+144,SFU Exchange/Metrotown Station,129,05:31,24:34,weekday,Bus
+145,SFU Exchange/Production Station,231,05:47,25:37,weekday,Bus
+146,Metrotown Station/Suncrest,74,06:05,24:12,weekday,Bus
+147,Metrotown Station/Edmonds Station,112,05:45,23:50,weekday,Bus
+148,Royal Oak Station/Edmonds Station,107,05:15,24:15,weekday,Bus
+15,Cambie,141,04:43,25:52,weekday,Bus
+151,Como Lake Ave,87,04:47,26:01,weekday,Bus
+152,Coquitlam Central Station/Lougheed Station,97,05:20,24:18,weekday,Bus
+153,Coquitlam Central Station/Braid Station,101,05:15,23:04,weekday,Bus
+155,6th Avenue,94,05:10,24:08,weekday,Bus
+156,Braid Station/Lougheed Station,74,05:30,25:10,weekday,Bus
+157,Burquitlam Station/Lougheed Station,73,05:30,23:40,weekday,Bus
+159,Coquitlam Central Station/Braid Station,91,05:02,25:25,weekday,Bus
+16,29th Avenue Station/Arbutus,201,04:49,25:04,weekday,Bus
+160,Port Coquitlam Station/Kootenay Loop,146,04:35,25:41,weekday,Bus
+169,Coquitlam Central Station/Braid Station,79,05:15,26:00,weekday,Bus
+17,Oak,148,05:10,25:26,weekday,Bus
+170,Port Coquitlam Station/Port Coquitlam South,110,05:38,24:01,weekday,Bus
+171,Coquitlam Central Station/Fremont,100,04:57,24:57,weekday,Bus
+172,Coquitlam Central Station/Riverside,100,04:58,24:37,weekday,Bus
+173,Coquitlam Central Station/Cedar,93,04:57,24:21,weekday,Bus
+174,Coquitlam Central Station/Rocklin,93,04:55,24:45,weekday,Bus
+175,Coquitlam Central Station/Meridian,46,05:50,18:44,weekday,Bus
+180,Moody Centre Station/Lougheed Station,136,04:42,24:40,weekday,Bus
+181,Moody Centre Station/Ioco,56,05:55,23:45,weekday,Bus
+182,Moody Centre Station/Belcarra,60,05:30,21:06,weekday,Bus
+183,Moody Centre Station/Coquitlam Central Station,114,04:26,26:00,weekday,Bus
+184,Moody Centre Station/Noons Creek,102,05:25,23:58,weekday,Bus
+185,Coquitlam Central Station/Lansdowne,102,05:30,23:45,weekday,Bus
+186,Coquitlam Central Station/Hampton Park,104,05:35,23:20,weekday,Bus
+187,Coquitlam Central Station/Parkway,108,04:32,23:30,weekday,Bus
+188,Coast Meridian Rd,115,04:30,26:15,weekday,Bus
+189,Coquitlam Central Station/Lafarge Park,66,05:42,23:40,weekday,Bus
+19,Kingsway,206,04:50,26:35,weekday,Bus
+191,Coquitlam Central Station/Princeton,72,05:25,22:47,weekday,Bus
+2,Macdonald,247,05:05,25:34,weekday,Bus
+20,Victoria,216,04:45,26:25,weekday,Bus
+209,Mountain Hwy,24,19:32,25:39,weekday,Bus
+210,Mountain Hwy Express,94,05:20,19:58,weekday,Bus
+211,Seymour/Phibbs Exchange/Burrard Station,96,05:18,25:44,weekday,Bus
+212,Dollarton Hwy,72,04:58,24:00,weekday,Bus
+214,Blueridge/Phibbs Exchange/Burrard Station,75,05:42,23:03,weekday,Bus
+215,Indian River/Phibbs Exchange,88,06:26,23:00,weekday,Bus
+22,Knight,197,04:52,25:43,weekday,Bus
+227,Lynn Valley/Phibbs Exchange,58,05:45,20:42,weekday,Bus
+228,Grand Blvd,111,04:50,26:04,weekday,Bus
+229,Lonsdale Ave,100,05:34,25:05,weekday,Bus
+23,Pacific,198,06:00,24:18,weekday,Bus
+230,Lonsdale Ave,91,05:29,25:16,weekday,Bus
+231,Harbourside/Lonsdale Quay,10,07:20,17:45,weekday,Bus
+232,Grouse Mountain/Phibbs Exchange,71,05:25,22:33,weekday,Bus
+236,Grouse Mountain/Lonsdale Quay,78,06:12,24:34,weekday,Bus
+240,Lynn Valley/Downtown,190,05:05,25:39,weekday,Bus
+241,Upper Lonsdale/Downtown,30,06:24,19:25,weekday,Bus
+245,Phibbs Exchange/Capilano University,284,05:43,25:33,weekday,Bus
+246,Highland/Downtown,96,05:37,26:04,weekday,Bus
+247,Grouse Mountain/Downtown,10,06:26,18:17,weekday,Bus
+249,Lonsdale Quay/Delbrook,96,05:26,25:49,weekday,Bus
+25,King Edward,203,05:09,24:28,weekday,Bus
+250,Horseshoe Bay/Dundarave/Vancouver,249,05:15,25:10,weekday,Bus
+251,Queens/Park Royal,50,06:15,23:00,weekday,Bus
+252,Inglewood/Park Royal,50,06:00,23:30,weekday,Bus
+253,Caulfeild/Vancouver/Park Royal,49,06:13,22:47,weekday,Bus
+254,British Properties/Park Royal/Van,46,06:53,23:19,weekday,Bus
+255,Dundarave/Capilano University,101,05:07,25:11,weekday,Bus
+256,Whitby Estate/Park Royal/Spuraway,28,06:05,19:40,weekday,Bus
+257,Horseshoe Bay/Vancouver Express,104,05:00,24:20,weekday,Bus
+26,Joyce Station/29th Avenue Station,116,05:12,25:35,weekday,Bus
+262,Lions Bay/Caulfeild,38,05:13,23:39,weekday,Bus
+27,Rupert,114,05:03,25:23,weekday,Bus
+28,Boundary,145,04:40,26:06,weekday,Bus
+280,Bluewater/Snug Cove,24,04:35,20:15,weekday,Bus
+281,Eagle Cliff/Snug Cove,22,04:45,20:15,weekday,Bus
+29,Elliott/29th Avenue Station,108,05:51,25:14,weekday,Bus
+3,Main,170,04:48,26:02,weekday,Bus
+301,Newton Exchange/Brighouse Station Express,103,04:15,23:02,weekday,Bus
+31,Metrotown Station/River District,94,06:00,22:14,weekday,Bus
+310,Scottsdale/Ladner,83,05:27,21:40,weekday,Bus
+311,Scottsdale/Bridgeport Station,25,04:30,19:05,weekday,Bus
+312,112 Street,100,05:20,25:39,weekday,Bus
+314,Surrey Central Station/Sunbury,57,05:16,24:46,weekday,Bus
+316,116 Street,71,04:58,21:54,weekday,Bus
+319,Scott Road,198,04:32,26:07,weekday,Bus
+320,Langley/Fleetwood/Surrey Central Station,154,04:35,26:14,weekday,Bus
+321,King George Blvd,233,04:11,26:34,weekday,Bus
+322,Newton Exchange/Scottsdale,154,04:50,24:00,weekday,Bus
+323,128 Street,238,04:27,26:00,weekday,Bus
+324,132 Street,121,05:02,23:58,weekday,Bus
+325,140 Street,105,05:19,23:58,weekday,Bus
+326,Guildford/Surrey Central Station,56,04:56,21:24,weekday,Bus
+329,Surrey Central Station/Scottsdale,19,07:07,17:41,weekday,Bus
+33,16th & 33rd Avenue,135,05:30,23:29,weekday,Bus
+335,Newton Exchange/Surrey Central Station,221,04:18,25:12,weekday,Bus
+337,Fraser Heights/Surrey Central Station,140,05:09,23:20,weekday,Bus
+338,East Fraser Heights/Guildford,58,07:00,21:16,weekday,Bus
+340,Scottsdale/22nd St Station,123,04:47,24:37,weekday,Bus
+341,Guildford/Newton Exchange,86,04:29,23:59,weekday,Bus
+342,Langley Centre/Newton Exchange,122,04:47,24:22,weekday,Bus
+345,152 Street,107,04:52,21:18,weekday,Bus
+350,White Rock Centre/Crescent Beach,103,04:14,26:50,weekday,Bus
+351,White Rock Centre/Bridgeport Station,163,04:23,26:02,weekday,Bus
+352,White Rock Centre/Bridgeport Station,22,04:39,18:57,weekday,Bus
+354,White Rock South/Bridgeport Station,17,05:07,18:04,weekday,Bus
+360,Ocean Park/Peace Arch Hospital,55,05:52,19:35,weekday,Bus
+361,Ocean Park/White Rock Centre,58,05:05,19:30,weekday,Bus
+362,Seaside/White Rock Centre,50,09:32,21:41,weekday,Bus
+363,Southpoint/Peace Arch Hospital,72,05:30,23:24,weekday,Bus
+364,64 Avenue,106,04:55,24:12,weekday,Bus
+370,Cloverdale/Willowbrook,44,06:00,20:30,weekday,Bus
+371,Surrey Central Station/Scott Rd Station,69,05:35,23:45,weekday,Bus
+372,Clayton Heights/Langley Centre,65,06:12,22:25,weekday,Bus
+373,Guildford/Surrey Central Station,157,04:45,23:47,weekday,Bus
+375,152 Street,68,05:35,24:05,weekday,Bus
+388,88 Avenue,66,05:01,21:21,weekday,Bus
+391,116 Street,11,05:20,18:07,weekday,Bus
+393,128 Street,12,05:50,18:46,weekday,Bus
+394,White Rock Centre/King George Station,29,04:28,18:54,weekday,Bus
+395,Langley Centre/King George Station,20,05:00,19:21,weekday,Bus
+4,Powell/UBC Exchange,153,05:13,24:06,weekday,Bus
+401,Brighouse Station/One Road,144,04:37,26:35,weekday,Bus
+402,Brighouse Station/Two Road,114,04:29,25:46,weekday,Bus
+403,Bridgeport Station/Three Road,131,04:26,26:16,weekday,Bus
+404,Brighouse Station/Four Road,76,04:47,25:32,weekday,Bus
+405,Five Road/Cambie,69,05:15,23:54,weekday,Bus
+406,Railway Ave,171,04:37,25:45,weekday,Bus
+407,Gilbert/Bridgeport,93,04:25,25:42,weekday,Bus
+408,Garden City,160,04:40,25:45,weekday,Bus
+41,41st Avenue,166,04:11,26:43,weekday,Bus
+410,Brighouse Station/22nd St Station,209,04:23,25:37,weekday,Bus
+412,Bridgeport Station/Sea Island South,72,06:23,19:17,weekday,Bus
+413,Riverport/Steveston,40,08:00,20:32,weekday,Bus
+414,Richmond Oval/Brighouse Station,48,09:10,20:51,weekday,Bus
+416,East Cambie/Brighouse Station,28,05:56,19:09,weekday,Bus
+418,Kingswood/22nd St Station,60,05:32,19:17,weekday,Bus
+430,Metrotown Station/Brighouse Station,135,04:58,23:05,weekday,Bus
+44,UBC Exchange/Downtown Express,110,06:23,19:12,weekday,Bus
+49,49th Avenue,328,05:27,24:15,weekday,Bus
+5,Robson,250,05:20,26:03,weekday,Bus
+50,Waterfront Station/False Creek South,141,04:53,25:42,weekday,Bus
+501,Langley Centre/Surrey Central Station,124,04:50,24:35,weekday,Bus
+502,Fraser Hwy,177,04:19,26:14,weekday,Bus
+503,Fraser Hwy Express,208,04:14,24:14,weekday,Bus
+509,Walnut Grove/Surrey Central Station,24,05:21,18:10,weekday,Bus
+531,White Rock Centre/Willowbrook,96,05:04,23:45,weekday,Bus
+555,Port Mann Express,142,04:50,23:10,weekday,Bus
+556,Langley Centre/Gloucester,28,05:15,18:30,weekday,Bus
+560,Murrayville/Langley Centre,36,06:30,23:35,weekday,Bus
+561,Langley Centre/Brookswood,37,06:05,24:00,weekday,Bus
+562,Langley Centre/Walnut Grove,84,04:45,24:10,weekday,Bus
+563,Langley Centre/Fernridge,40,04:30,22:50,weekday,Bus
+564,Langley Centre/Willowbrook,30,07:00,21:35,weekday,Bus
+595,208 Street,74,04:29,24:09,weekday,Bus
+6,Davie,250,05:21,25:48,weekday,Bus
+601,Bridgeport Station/South Delta,131,04:10,26:43,weekday,Bus
+602,Bridgeport Station/Tsawwassen Heights,18,05:33,18:05,weekday,Bus
+603,Bridgeport Station/Beach Grove,26,05:20,19:34,weekday,Bus
+604,Bridgeport Station/English Bluff,24,05:58,19:23,weekday,Bus
+606,Ladner Ring,12,14:48,19:07,weekday,Bus
+608,Ladner Ring,12,05:35,07:47,weekday,Bus
+609,South Delta Exchange/Ladner Exchange,77,04:50,24:00,weekday,Bus
+614,English Bluff/South Delta Exchange,26,09:35,21:51,weekday,Bus
+616,Ladner South/Ladner Exchange,46,07:45,18:51,weekday,Bus
+618,Ladner North/Ladner Exchange,46,08:09,19:13,weekday,Bus
+619,South Delta Exchange/Boundary Bay,26,09:10,21:26,weekday,Bus
+620,Tsawwassen Ferry/Bridgeport Station Exp,50,05:58,23:00,weekday,Bus
+640,River Road,185,04:30,23:40,weekday,Bus
+68,UBC Exchange/Wesbrook Village,132,06:40,24:46,weekday,Bus
+7,Nanaimo Station/Dunbar,151,05:16,25:06,weekday,Bus
+701,Coquitlam Central Station/Haney Place/Maple Ridge E,155,04:00,26:05,weekday,Bus
+719,Meadowtown/Fraser Way,56,05:25,22:02,weekday,Bus
+722,Meadowtown/Bonson,56,05:10,22:03,weekday,Bus
+733,Rock Ridge/Haney Place,58,05:03,21:06,weekday,Bus
+741,Anderson Creek/Haney Place,64,05:01,21:12,weekday,Bus
+743,Haney Place/Meadowtown,53,05:00,22:47,weekday,Bus
+744,Haney Place/Meadowtown,53,05:16,22:15,weekday,Bus
+745,Haney Place/Cottonwood,61,05:04,21:34,weekday,Bus
+746,Haney Place/Albion,58,05:21,21:15,weekday,Bus
+748,Thornhill/Haney Place,14,05:45,18:57,weekday,Bus
+749,Ruskin/Haney Place,15,06:49,19:31,weekday,Bus
+791,Haney Place/Braid Station,87,04:20,20:55,weekday,Bus
+8,Fraser,171,04:57,26:34,weekday,Bus
+80,Marine Dr Express,52,05:30,18:31,weekday,Bus
+84,4th Avenue Express,135,05:58,22:36,weekday,Bus
+840,Brookswood School Special,1,07:57,07:57,weekday,Bus
+855,Elgin Park School Special,2,07:37,15:10,weekday,Bus
+864,Lord Tweedsmuir School Special,1,14:35,14:35,weekday,Bus
+865,Samuel Robertson School Special,2,14:50,14:55,weekday,Bus
+880,Windsor School Special,1,15:15,15:15,weekday,Bus
+881,Carson Graham School Special,2,08:45,15:17,weekday,Bus
+9,Broadway,243,04:36,26:30,weekday,Bus
+99,Broadway B-Line,460,05:24,26:48,weekday,Bus
+Canada Line,Canada Line,626,04:48,25:15,weekday,SkyTrain
+Expo Line,Expo Line,894,05:06,25:28,weekday,SkyTrain
+Millennium Line,Millennium Line,541,05:03,25:29,weekday,SkyTrain
+N10,Granville-YVR,13,25:15,28:57,weekday,Bus
+N15,Cambie,6,25:46,27:09,weekday,Bus
+N17,West Broadway,7,25:39,27:14,weekday,Bus
+N19,Kingsway,11,24:50,28:25,weekday,Bus
+N20,Victoria,16,25:16,29:09,weekday,Bus
+N22,Macdonald,6,25:42,27:09,weekday,Bus
+N24,Downtown/Lynn Valley,10,25:00,27:30,weekday,Bus
+N35,Hastings St,17,24:55,29:16,weekday,Bus
+N8,Fraser,15,25:29,29:09,weekday,Bus
+N9,Broadway-Lougheed,21,03:33,28:12,weekday,Bus
+R1,King George Blvd,221,04:26,25:09,weekday,Bus
+R2,Marine-Willingdon Drive,291,05:05,26:10,weekday,Bus
+R3,Lougheed Hwy,182,05:02,24:05,weekday,Bus
+R4,41st Avenue,396,05:00,25:01,weekday,Bus
+R5,Hastings St,260,04:51,25:36,weekday,Bus
+R6,Scott Road,255,04:30,25:10,weekday,Bus
+SeaBus,SeaBus,164,05:47,25:22,weekday,SeaBus
+WCE,West Coast Express,10,05:25,18:20,weekday,West Coast Express
+10,Granville,150,04:32,25:35,saturday,Bus
+100,Marine Drive,179,04:22,25:52,saturday,Bus
+101,Lougheed Station/22nd St Station,70,06:00,25:26,saturday,Bus
+102,New West Station/Victoria  Hill,134,06:16,24:00,saturday,Bus
+103,New West Station/Quayside,130,06:48,24:05,saturday,Bus
+104,22nd St Station/Annacis Island,72,05:38,25:01,saturday,Bus
+105,New West Station/Uptown,66,06:40,24:10,saturday,Bus
+106,6th Street,169,05:12,26:13,saturday,Bus
+109,New West Station/Lougheed Station,56,05:00,25:30,saturday,Bus
+110,Lougheed Station/Metrotown Station,72,06:02,25:30,saturday,Bus
+112,12th Street,131,05:33,26:43,saturday,Bus
+116,North Fraser Way,66,06:30,23:35,saturday,Bus
+119,Kingsway,165,05:10,26:05,saturday,Bus
+123,Canada Way,139,04:43,25:53,saturday,Bus
+128,8th Avenue,77,05:55,25:51,saturday,Bus
+129,Patterson Station/Holdom Station,72,05:59,24:49,saturday,Bus
+130,Willingdon,143,05:47,25:40,saturday,Bus
+131,Hastings @ Gilmore/Kootenay Loop,30,07:30,21:59,saturday,Bus
+132,Capitol Hill/Hastings @ Gilmore,30,07:41,21:51,saturday,Bus
+133,Holdom Station/Edmonds Station,72,06:16,24:31,saturday,Bus
+134,Lake City Station/Brentwood Station,70,06:08,24:31,saturday,Bus
+136,Lougheed Station/Brentwood Station,70,06:00,24:35,saturday,Bus
+14,Hastings/UBC Exchange,192,03:00,25:43,saturday,Bus
+144,SFU Exchange/Metrotown Station,85,05:58,24:28,saturday,Bus
+145,SFU Exchange/Production Station,114,06:56,24:59,saturday,Bus
+146,Metrotown Station/Suncrest,58,08:30,22:37,saturday,Bus
+147,Metrotown Station/Edmonds Station,85,06:20,23:20,saturday,Bus
+148,Royal Oak Station/Edmonds Station,67,06:15,23:29,saturday,Bus
+15,Cambie,149,04:47,26:03,saturday,Bus
+151,Como Lake Ave,80,06:00,26:00,saturday,Bus
+152,Coquitlam Central Station/Lougheed Station,79,06:28,24:15,saturday,Bus
+153,Coquitlam Central Station/Braid Station,70,05:30,23:35,saturday,Bus
+155,6th Avenue,76,05:40,24:12,saturday,Bus
+156,Braid Station/Lougheed Station,68,05:25,25:10,saturday,Bus
+157,Burquitlam Station/Lougheed Station,77,05:45,24:00,saturday,Bus
+159,Coquitlam Central Station/Braid Station,69,06:50,25:54,saturday,Bus
+16,29th Avenue Station/Arbutus,173,05:10,25:05,saturday,Bus
+160,Port Coquitlam Station/Kootenay Loop,133,05:43,25:40,saturday,Bus
+169,Coquitlam Central Station/Braid Station,81,05:50,26:00,saturday,Bus
+17,Oak,146,05:19,25:32,saturday,Bus
+170,Port Coquitlam Station/Port Coquitlam South,72,06:21,24:01,saturday,Bus
+171,Coquitlam Central Station/Fremont,61,06:46,24:50,saturday,Bus
+172,Coquitlam Central Station/Riverside,61,06:25,24:30,saturday,Bus
+173,Coquitlam Central Station/Cedar,62,06:15,24:15,saturday,Bus
+174,Coquitlam Central Station/Rocklin,62,06:01,23:49,saturday,Bus
+180,Moody Centre Station/Lougheed Station,86,06:00,23:35,saturday,Bus
+181,Moody Centre Station/Ioco,33,07:35,23:44,saturday,Bus
+182,Moody Centre Station/Belcarra,26,08:15,20:50,saturday,Bus
+183,Moody Centre Station/Coquitlam Central Station,83,05:20,26:05,saturday,Bus
+184,Moody Centre Station/Noons Creek,67,07:20,23:55,saturday,Bus
+185,Coquitlam Central Station/Lansdowne,67,07:15,23:45,saturday,Bus
+186,Coquitlam Central Station/Hampton Park,80,05:37,23:15,saturday,Bus
+187,Coquitlam Central Station/Parkway,72,05:45,23:29,saturday,Bus
+188,Coast Meridian Rd,81,05:35,26:15,saturday,Bus
+189,Coquitlam Central Station/Lafarge Park,58,06:55,22:31,saturday,Bus
+19,Kingsway,198,04:39,26:28,saturday,Bus
+191,Coquitlam Central Station/Princeton,68,05:52,23:51,saturday,Bus
+2,Macdonald,187,05:44,25:35,saturday,Bus
+20,Victoria,204,04:47,26:25,saturday,Bus
+209,Mountain Hwy,23,19:30,25:42,saturday,Bus
+210,Mountain Hwy Express,68,05:45,20:04,saturday,Bus
+211,Seymour/Phibbs Exchange/Burrard Station,65,06:16,25:51,saturday,Bus
+212,Dollarton Hwy,66,05:33,23:54,saturday,Bus
+214,Blueridge/Phibbs Exchange/Burrard Station,66,05:47,23:03,saturday,Bus
+215,Indian River/Phibbs Exchange,58,07:05,23:00,saturday,Bus
+22,Knight,155,05:34,25:49,saturday,Bus
+227,Lynn Valley/Phibbs Exchange,56,06:15,20:40,saturday,Bus
+228,Grand Blvd,82,05:14,25:39,saturday,Bus
+229,Lonsdale Ave,91,06:36,25:38,saturday,Bus
+23,Pacific,172,07:55,24:21,saturday,Bus
+230,Lonsdale Ave,72,06:02,25:08,saturday,Bus
+232,Grouse Mountain/Phibbs Exchange,64,06:17,22:34,saturday,Bus
+236,Grouse Mountain/Lonsdale Quay,100,06:30,24:32,saturday,Bus
+240,Lynn Valley/Downtown,160,05:54,24:42,saturday,Bus
+245,Phibbs Exchange/Capilano University,78,06:17,25:38,saturday,Bus
+246,Highland/Downtown,67,05:55,26:04,saturday,Bus
+249,Lonsdale Quay/Delbrook,67,05:59,25:48,saturday,Bus
+25,King Edward,145,05:40,24:25,saturday,Bus
+250,Horseshoe Bay/Dundarave/Vancouver,211,05:16,25:10,saturday,Bus
+251,Queens/Park Royal,33,07:35,23:35,saturday,Bus
+252,Inglewood/Park Royal,32,08:05,23:05,saturday,Bus
+253,Caulfeild/Vancouver/Park Royal,32,07:15,22:48,saturday,Bus
+254,British Properties/Park Royal/Van,32,07:27,23:22,saturday,Bus
+255,Dundarave/Capilano University,91,05:08,25:00,saturday,Bus
+256,Whitby Estate/Park Royal/Spuraway,30,07:05,21:40,saturday,Bus
+257,Horseshoe Bay/Vancouver Express,118,05:00,23:20,saturday,Bus
+26,Joyce Station/29th Avenue Station,97,05:33,25:32,saturday,Bus
+262,Lions Bay/Caulfeild,36,06:18,23:39,saturday,Bus
+27,Rupert,98,05:28,25:26,saturday,Bus
+28,Boundary,98,06:01,24:58,saturday,Bus
+280,Bluewater/Snug Cove,10,08:00,19:00,saturday,Bus
+281,Eagle Cliff/Snug Cove,11,08:35,19:00,saturday,Bus
+282,Mt Gardner/Snug Cove,12,09:20,19:10,saturday,Bus
+29,Elliott/29th Avenue Station,88,06:06,25:14,saturday,Bus
+3,Main,158,04:59,25:32,saturday,Bus
+301,Newton Exchange/Brighouse Station Express,83,05:00,22:31,saturday,Bus
+31,Metrotown Station/River District,74,07:10,22:15,saturday,Bus
+310,Scottsdale/Ladner,64,06:41,21:58,saturday,Bus
+312,112 Street,79,05:31,25:19,saturday,Bus
+314,Surrey Central Station/Sunbury,40,07:08,24:38,saturday,Bus
+316,116 Street,64,06:00,22:22,saturday,Bus
+319,Scott Road,164,05:15,26:00,saturday,Bus
+320,Langley/Fleetwood/Surrey Central Station,139,05:05,26:19,saturday,Bus
+321,King George Blvd,215,05:17,26:21,saturday,Bus
+322,Newton Exchange/Scottsdale,125,06:30,24:00,saturday,Bus
+323,128 Street,186,05:30,25:35,saturday,Bus
+324,132 Street,88,05:26,24:02,saturday,Bus
+325,140 Street,76,05:39,24:20,saturday,Bus
+326,Guildford/Surrey Central Station,27,07:55,20:57,saturday,Bus
+329,Surrey Central Station/Scottsdale,18,09:10,18:00,saturday,Bus
+33,16th & 33rd Avenue,72,06:30,23:28,saturday,Bus
+335,Newton Exchange/Surrey Central Station,156,06:00,25:20,saturday,Bus
+337,Fraser Heights/Surrey Central Station,128,05:50,23:14,saturday,Bus
+338,East Fraser Heights/Guildford,50,08:02,20:15,saturday,Bus
+340,Scottsdale/22nd St Station,85,05:09,24:40,saturday,Bus
+341,Guildford/Newton Exchange,68,06:05,23:57,saturday,Bus
+342,Langley Centre/Newton Exchange,94,06:40,23:50,saturday,Bus
+350,White Rock Centre/Crescent Beach,85,04:14,26:34,saturday,Bus
+351,White Rock Centre/Bridgeport Station,140,04:25,25:50,saturday,Bus
+360,Ocean Park/Peace Arch Hospital,28,07:30,21:28,saturday,Bus
+361,Ocean Park/White Rock Centre,28,07:30,21:00,saturday,Bus
+362,Seaside/White Rock Centre,68,08:00,24:40,saturday,Bus
+363,Southpoint/Peace Arch Hospital,66,07:00,23:30,saturday,Bus
+364,64 Avenue,87,05:30,23:31,saturday,Bus
+370,Cloverdale/Willowbrook,25,08:30,20:30,saturday,Bus
+371,Surrey Central Station/Scott Rd Station,59,06:10,24:06,saturday,Bus
+372,Clayton Heights/Langley Centre,56,07:10,21:15,saturday,Bus
+373,Guildford/Surrey Central Station,109,06:30,23:44,saturday,Bus
+375,152 Street,85,05:40,24:02,saturday,Bus
+4,Powell/UBC Exchange,147,05:32,24:06,saturday,Bus
+401,Brighouse Station/One Road,126,05:02,26:30,saturday,Bus
+402,Brighouse Station/Two Road,68,06:03,24:46,saturday,Bus
+403,Bridgeport Station/Three Road,129,04:18,26:22,saturday,Bus
+404,Brighouse Station/Four Road,72,05:13,24:53,saturday,Bus
+405,Five Road/Cambie,61,06:14,23:55,saturday,Bus
+406,Railway Ave,149,04:41,25:45,saturday,Bus
+407,Gilbert/Bridgeport,70,05:54,25:41,saturday,Bus
+408,Garden City,97,05:17,25:50,saturday,Bus
+41,41st Avenue,166,04:14,26:38,saturday,Bus
+410,Brighouse Station/22nd St Station,158,04:28,25:57,saturday,Bus
+412,Bridgeport Station/Sea Island South,42,08:55,19:05,saturday,Bus
+413,Riverport/Steveston,39,09:10,23:28,saturday,Bus
+414,Richmond Oval/Brighouse Station,40,09:10,20:30,saturday,Bus
+430,Metrotown Station/Brighouse Station,99,06:38,22:50,saturday,Bus
+49,49th Avenue,177,06:09,24:14,saturday,Bus
+5,Robson,209,05:34,26:00,saturday,Bus
+50,Waterfront Station/False Creek South,149,04:55,25:30,saturday,Bus
+501,Langley Centre/Surrey Central Station,99,05:58,24:35,saturday,Bus
+502,Fraser Hwy,163,05:37,26:30,saturday,Bus
+503,Fraser Hwy Express,173,05:29,23:56,saturday,Bus
+531,White Rock Centre/Willowbrook,68,05:46,23:50,saturday,Bus
+555,Port Mann Express,66,06:40,23:08,saturday,Bus
+560,Murrayville/Langley Centre,34,07:30,23:35,saturday,Bus
+561,Langley Centre/Brookswood,34,07:05,24:00,saturday,Bus
+562,Langley Centre/Walnut Grove,70,07:40,24:03,saturday,Bus
+563,Langley Centre/Fernridge,31,07:50,22:50,saturday,Bus
+564,Langley Centre/Willowbrook,26,09:00,21:35,saturday,Bus
+595,208 Street,66,06:00,24:17,saturday,Bus
+6,Davie,209,05:28,25:44,saturday,Bus
+601,Bridgeport Station/South Delta,106,04:18,26:37,saturday,Bus
+609,South Delta Exchange/Ladner Exchange,63,06:15,21:50,saturday,Bus
+614,English Bluff/South Delta Exchange,24,09:35,20:47,saturday,Bus
+616,Ladner South/Ladner Exchange,42,08:45,18:52,saturday,Bus
+618,Ladner North/Ladner Exchange,42,09:10,19:19,saturday,Bus
+619,South Delta Exchange/Boundary Bay,26,09:05,21:21,saturday,Bus
+620,Tsawwassen Ferry/Bridgeport Station Exp,75,05:58,23:16,saturday,Bus
+640,River Road,79,06:14,23:26,saturday,Bus
+68,UBC Exchange/Wesbrook Village,124,07:40,24:46,saturday,Bus
+7,Nanaimo Station/Dunbar,145,05:38,25:09,saturday,Bus
+701,Coquitlam Central Station/Haney Place/Maple Ridge E,134,05:12,26:05,saturday,Bus
+719,Meadowtown/Fraser Way,38,08:10,22:20,saturday,Bus
+722,Meadowtown/Bonson,38,08:23,22:00,saturday,Bus
+733,Rock Ridge/Haney Place,40,06:57,21:24,saturday,Bus
+741,Anderson Creek/Haney Place,40,06:56,21:26,saturday,Bus
+743,Haney Place/Meadowtown,25,07:30,19:35,saturday,Bus
+744,Haney Place/Meadowtown,25,07:30,19:30,saturday,Bus
+745,Haney Place/Cottonwood,22,08:05,19:21,saturday,Bus
+746,Haney Place/Albion,22,08:24,19:00,saturday,Bus
+748,Thornhill/Haney Place,12,08:00,18:25,saturday,Bus
+749,Ruskin/Haney Place,12,08:55,19:28,saturday,Bus
+8,Fraser,186,04:53,26:23,saturday,Bus
+84,4th Avenue Express,108,07:04,21:14,saturday,Bus
+9,Broadway,202,04:40,26:29,saturday,Bus
+99,Broadway B-Line,290,05:26,27:26,saturday,Bus
+Canada Line,Canada Line,526,04:48,25:15,saturday,SkyTrain
+Expo Line,Expo Line,728,06:08,25:31,saturday,SkyTrain
+Millennium Line,Millennium Line,363,05:59,25:29,saturday,SkyTrain
+N10,Granville-YVR,12,25:15,28:51,saturday,Bus
+N15,Cambie,6,25:38,27:09,saturday,Bus
+N17,West Broadway,7,25:36,27:06,saturday,Bus
+N19,Kingsway,20,04:34,28:19,saturday,Bus
+N20,Victoria,16,25:20,29:09,saturday,Bus
+N22,Macdonald,6,25:36,27:09,saturday,Bus
+N24,Downtown/Lynn Valley,12,05:15,27:33,saturday,Bus
+N35,Hastings St,18,25:24,29:11,saturday,Bus
+N8,Fraser,15,25:31,29:11,saturday,Bus
+N9,Broadway-Lougheed,24,03:28,28:14,saturday,Bus
+R1,King George Blvd,187,04:20,24:57,saturday,Bus
+R2,Marine-Willingdon Drive,202,05:12,26:01,saturday,Bus
+R3,Lougheed Hwy,154,05:00,24:05,saturday,Bus
+R4,41st Avenue,234,05:00,24:59,saturday,Bus
+R5,Hastings St,180,04:41,25:51,saturday,Bus
+R6,Scott Road,217,05:07,25:00,saturday,Bus
+SeaBus,SeaBus,134,06:02,25:22,saturday,SeaBus
+10,Granville,144,05:19,25:35,sunday,Bus
+100,Marine Drive,166,04:16,25:49,sunday,Bus
+101,Lougheed Station/22nd St Station,63,07:30,24:59,sunday,Bus
+102,New West Station/Victoria  Hill,124,07:50,23:58,sunday,Bus
+103,New West Station/Quayside,124,07:39,24:03,sunday,Bus
+104,22nd St Station/Annacis Island,64,07:11,25:01,sunday,Bus
+105,New West Station/Uptown,66,07:40,24:11,sunday,Bus
+106,6th Street,152,05:42,25:45,sunday,Bus
+109,New West Station/Lougheed Station,51,06:35,24:30,sunday,Bus
+110,Lougheed Station/Metrotown Station,66,07:35,25:35,sunday,Bus
+112,12th Street,100,06:32,25:05,sunday,Bus
+116,North Fraser Way,62,07:33,23:20,sunday,Bus
+119,Kingsway,148,05:39,26:17,sunday,Bus
+123,Canada Way,132,05:45,25:35,sunday,Bus
+128,8th Avenue,70,06:55,24:29,sunday,Bus
+129,Patterson Station/Holdom Station,67,06:58,24:18,sunday,Bus
+130,Willingdon,134,05:55,25:27,sunday,Bus
+131,Hastings @ Gilmore/Kootenay Loop,28,08:30,22:00,sunday,Bus
+132,Capitol Hill/Hastings @ Gilmore,28,08:43,21:51,sunday,Bus
+133,Holdom Station/Edmonds Station,67,07:14,24:30,sunday,Bus
+134,Lake City Station/Brentwood Station,66,07:11,24:21,sunday,Bus
+136,Lougheed Station/Brentwood Station,66,07:00,24:35,sunday,Bus
+14,Hastings/UBC Exchange,168,02:59,25:41,sunday,Bus
+144,SFU Exchange/Metrotown Station,67,07:05,24:30,sunday,Bus
+145,SFU Exchange/Production Station,108,07:51,24:34,sunday,Bus
+146,Metrotown Station/Suncrest,56,09:00,22:38,sunday,Bus
+147,Metrotown Station/Edmonds Station,72,07:22,23:22,sunday,Bus
+148,Royal Oak Station/Edmonds Station,63,07:15,23:29,sunday,Bus
+15,Cambie,130,04:47,25:58,sunday,Bus
+151,Como Lake Ave,72,06:55,24:55,sunday,Bus
+152,Coquitlam Central Station/Lougheed Station,62,07:00,24:30,sunday,Bus
+153,Coquitlam Central Station/Braid Station,62,07:00,23:35,sunday,Bus
+155,6th Avenue,71,06:35,24:06,sunday,Bus
+156,Braid Station/Lougheed Station,51,06:30,25:12,sunday,Bus
+157,Burquitlam Station/Lougheed Station,74,06:20,23:50,sunday,Bus
+159,Coquitlam Central Station/Braid Station,60,06:52,24:10,sunday,Bus
+16,29th Avenue Station/Arbutus,148,05:58,25:04,sunday,Bus
+160,Port Coquitlam Station/Kootenay Loop,123,06:53,24:40,sunday,Bus
+169,Coquitlam Central Station/Braid Station,73,05:55,23:55,sunday,Bus
+17,Oak,146,05:22,25:38,sunday,Bus
+170,Port Coquitlam Station/Port Coquitlam South,68,07:21,24:01,sunday,Bus
+171,Coquitlam Central Station/Fremont,52,06:51,24:00,sunday,Bus
+172,Coquitlam Central Station/Riverside,52,06:30,24:12,sunday,Bus
+173,Coquitlam Central Station/Cedar,53,06:15,24:15,sunday,Bus
+174,Coquitlam Central Station/Rocklin,53,06:00,23:50,sunday,Bus
+180,Moody Centre Station/Lougheed Station,83,06:35,23:35,sunday,Bus
+181,Moody Centre Station/Ioco,31,08:36,23:42,sunday,Bus
+182,Moody Centre Station/Belcarra,26,08:15,20:52,sunday,Bus
+183,Moody Centre Station/Coquitlam Central Station,80,05:20,25:05,sunday,Bus
+184,Moody Centre Station/Noons Creek,56,07:56,21:57,sunday,Bus
+185,Coquitlam Central Station/Lansdowne,56,07:45,21:45,sunday,Bus
+186,Coquitlam Central Station/Hampton Park,68,06:35,23:14,sunday,Bus
+187,Coquitlam Central Station/Parkway,60,06:45,21:31,sunday,Bus
+188,Coast Meridian Rd,75,06:30,25:05,sunday,Bus
+189,Coquitlam Central Station/Lafarge Park,56,06:55,21:36,sunday,Bus
+19,Kingsway,211,04:54,26:29,sunday,Bus
+191,Coquitlam Central Station/Princeton,62,07:32,23:52,sunday,Bus
+2,Macdonald,186,06:12,25:48,sunday,Bus
+20,Victoria,191,05:01,26:20,sunday,Bus
+209,Mountain Hwy,24,19:25,25:37,sunday,Bus
+210,Mountain Hwy Express,53,06:47,19:50,sunday,Bus
+211,Seymour/Phibbs Exchange/Burrard Station,64,06:53,25:56,sunday,Bus
+212,Dollarton Hwy,62,07:30,23:22,sunday,Bus
+214,Blueridge/Phibbs Exchange/Burrard Station,60,07:47,23:07,sunday,Bus
+215,Indian River/Phibbs Exchange,52,08:35,23:02,sunday,Bus
+22,Knight,147,06:14,25:43,sunday,Bus
+227,Lynn Valley/Phibbs Exchange,50,07:45,20:40,sunday,Bus
+228,Grand Blvd,66,06:46,24:05,sunday,Bus
+229,Lonsdale Ave,78,08:01,24:05,sunday,Bus
+23,Pacific,149,07:50,24:14,sunday,Bus
+230,Lonsdale Ave,62,07:54,24:35,sunday,Bus
+232,Grouse Mountain/Phibbs Exchange,60,07:19,22:34,sunday,Bus
+236,Grouse Mountain/Lonsdale Quay,92,07:33,23:04,sunday,Bus
+240,Lynn Valley/Downtown,125,05:57,23:10,sunday,Bus
+245,Phibbs Exchange/Capilano University,72,07:47,25:38,sunday,Bus
+246,Highland/Downtown,54,07:20,24:21,sunday,Bus
+249,Lonsdale Quay/Delbrook,54,07:02,24:38,sunday,Bus
+25,King Edward,133,05:48,24:18,sunday,Bus
+250,Horseshoe Bay/Dundarave/Vancouver,180,06:24,25:40,sunday,Bus
+251,Queens/Park Royal,28,09:35,23:35,sunday,Bus
+252,Inglewood/Park Royal,28,10:05,23:05,sunday,Bus
+253,Caulfeild/Vancouver/Park Royal,30,08:15,22:49,sunday,Bus
+254,British Properties/Park Royal/Van,28,09:27,22:52,sunday,Bus
+255,Dundarave/Capilano University,87,06:20,25:00,sunday,Bus
+256,Whitby Estate/Park Royal/Spuraway,24,09:05,20:40,sunday,Bus
+257,Horseshoe Bay/Vancouver Express,106,05:10,23:30,sunday,Bus
+26,Joyce Station/29th Avenue Station,68,06:30,24:52,sunday,Bus
+262,Lions Bay/Caulfeild,34,07:18,23:39,sunday,Bus
+27,Rupert,67,06:33,24:31,sunday,Bus
+28,Boundary,94,06:01,25:19,sunday,Bus
+280,Bluewater/Snug Cove,10,08:00,19:00,sunday,Bus
+281,Eagle Cliff/Snug Cove,11,08:35,19:00,sunday,Bus
+282,Mt Gardner/Snug Cove,12,09:20,19:10,sunday,Bus
+29,Elliott/29th Avenue Station,64,07:07,24:24,sunday,Bus
+3,Main,148,04:57,25:33,sunday,Bus
+301,Newton Exchange/Brighouse Station Express,72,05:00,22:31,sunday,Bus
+31,Metrotown Station/River District,72,07:50,22:12,sunday,Bus
+310,Scottsdale/Ladner,62,07:10,21:57,sunday,Bus
+312,112 Street,63,07:30,24:41,sunday,Bus
+314,Surrey Central Station/Sunbury,34,07:50,24:16,sunday,Bus
+316,116 Street,46,08:10,23:16,sunday,Bus
+319,Scott Road,152,05:45,25:09,sunday,Bus
+320,Langley/Fleetwood/Surrey Central Station,129,05:59,25:19,sunday,Bus
+321,King George Blvd,179,05:03,25:48,sunday,Bus
+322,Newton Exchange/Scottsdale,118,07:30,24:10,sunday,Bus
+323,128 Street,178,05:45,24:40,sunday,Bus
+324,132 Street,83,05:57,23:57,sunday,Bus
+325,140 Street,81,06:20,23:50,sunday,Bus
+326,Guildford/Surrey Central Station,22,10:30,21:16,sunday,Bus
+33,16th & 33rd Avenue,64,07:28,23:26,sunday,Bus
+335,Newton Exchange/Surrey Central Station,135,07:30,23:48,sunday,Bus
+337,Fraser Heights/Surrey Central Station,114,05:49,21:43,sunday,Bus
+338,East Fraser Heights/Guildford,46,08:00,19:16,sunday,Bus
+340,Scottsdale/22nd St Station,77,05:13,24:41,sunday,Bus
+341,Guildford/Newton Exchange,62,07:14,24:03,sunday,Bus
+342,Langley Centre/Newton Exchange,73,07:00,23:28,sunday,Bus
+350,White Rock Centre/Crescent Beach,85,04:13,26:37,sunday,Bus
+351,White Rock Centre/Bridgeport Station,140,04:25,25:50,sunday,Bus
+360,Ocean Park/Peace Arch Hospital,23,08:06,19:07,sunday,Bus
+361,Ocean Park/White Rock Centre,21,08:28,18:28,sunday,Bus
+362,Seaside/White Rock Centre,54,08:30,21:40,sunday,Bus
+363,Southpoint/Peace Arch Hospital,64,07:00,23:40,sunday,Bus
+364,64 Avenue,70,05:47,23:56,sunday,Bus
+370,Cloverdale/Willowbrook,25,08:30,20:30,sunday,Bus
+371,Surrey Central Station/Scott Rd Station,44,07:10,23:38,sunday,Bus
+372,Clayton Heights/Langley Centre,52,08:10,21:10,sunday,Bus
+373,Guildford/Surrey Central Station,93,07:10,23:22,sunday,Bus
+375,152 Street,78,06:49,24:00,sunday,Bus
+4,Powell/UBC Exchange,127,06:06,24:08,sunday,Bus
+401,Brighouse Station/One Road,103,05:11,26:30,sunday,Bus
+402,Brighouse Station/Two Road,68,06:18,24:48,sunday,Bus
+403,Bridgeport Station/Three Road,119,04:50,26:14,sunday,Bus
+404,Brighouse Station/Four Road,69,06:28,25:38,sunday,Bus
+405,Five Road/Cambie,53,07:43,24:09,sunday,Bus
+406,Railway Ave,149,04:42,25:50,sunday,Bus
+407,Gilbert/Bridgeport,65,06:30,25:43,sunday,Bus
+408,Garden City,87,05:22,25:50,sunday,Bus
+41,41st Avenue,165,04:18,26:39,sunday,Bus
+410,Brighouse Station/22nd St Station,148,04:24,26:19,sunday,Bus
+413,Riverport/Steveston,26,11:10,19:10,sunday,Bus
+430,Metrotown Station/Brighouse Station,91,07:41,22:42,sunday,Bus
+49,49th Avenue,157,06:06,24:13,sunday,Bus
+5,Robson,195,06:30,26:00,sunday,Bus
+50,Waterfront Station/False Creek South,130,04:31,25:27,sunday,Bus
+501,Langley Centre/Surrey Central Station,78,05:43,23:40,sunday,Bus
+502,Fraser Hwy,144,05:52,24:00,sunday,Bus
+503,Fraser Hwy Express,140,05:28,24:15,sunday,Bus
+531,White Rock Centre/Willowbrook,68,05:50,23:50,sunday,Bus
+555,Port Mann Express,62,07:40,23:06,sunday,Bus
+560,Murrayville/Langley Centre,32,08:30,23:35,sunday,Bus
+561,Langley Centre/Brookswood,32,08:05,24:00,sunday,Bus
+562,Langley Centre/Walnut Grove,22,08:15,19:03,sunday,Bus
+563,Langley Centre/Fernridge,19,08:50,17:50,sunday,Bus
+564,Langley Centre/Willowbrook,20,09:00,18:35,sunday,Bus
+595,208 Street,66,06:08,24:30,sunday,Bus
+6,Davie,195,06:16,25:47,sunday,Bus
+601,Bridgeport Station/South Delta,106,04:19,26:35,sunday,Bus
+609,South Delta Exchange/Ladner Exchange,57,06:45,20:50,sunday,Bus
+614,English Bluff/South Delta Exchange,22,09:35,19:41,sunday,Bus
+616,Ladner South/Ladner Exchange,32,08:45,18:51,sunday,Bus
+618,Ladner North/Ladner Exchange,28,09:40,18:29,sunday,Bus
+619,South Delta Exchange/Boundary Bay,24,09:05,20:17,sunday,Bus
+620,Tsawwassen Ferry/Bridgeport Station Exp,89,05:58,25:05,sunday,Bus
+640,River Road,66,06:43,23:29,sunday,Bus
+68,UBC Exchange/Wesbrook Village,110,08:00,24:46,sunday,Bus
+7,Nanaimo Station/Dunbar,123,05:47,25:23,sunday,Bus
+701,Coquitlam Central Station/Haney Place/Maple Ridge E,129,06:10,25:17,sunday,Bus
+719,Meadowtown/Fraser Way,38,08:10,22:20,sunday,Bus
+722,Meadowtown/Bonson,38,08:24,22:00,sunday,Bus
+733,Rock Ridge/Haney Place,38,07:45,21:29,sunday,Bus
+741,Anderson Creek/Haney Place,38,07:40,21:30,sunday,Bus
+743,Haney Place/Meadowtown,25,07:45,19:45,sunday,Bus
+744,Haney Place/Meadowtown,24,08:15,19:30,sunday,Bus
+745,Haney Place/Cottonwood,22,08:00,19:22,sunday,Bus
+746,Haney Place/Albion,22,08:19,19:00,sunday,Bus
+8,Fraser,174,05:32,26:34,sunday,Bus
+84,4th Avenue Express,70,08:00,21:14,sunday,Bus
+9,Broadway,196,04:54,26:22,sunday,Bus
+99,Broadway B-Line,202,06:43,26:46,sunday,Bus
+Canada Line,Canada Line,518,04:48,25:15,sunday,SkyTrain
+Expo Line,Expo Line,620,07:06,24:32,sunday,SkyTrain
+Millennium Line,Millennium Line,322,06:49,24:29,sunday,SkyTrain
+N10,Granville-YVR,13,25:15,28:57,sunday,Bus
+N15,Cambie,6,25:42,27:09,sunday,Bus
+N17,West Broadway,7,25:38,27:16,sunday,Bus
+N19,Kingsway,22,04:35,28:12,sunday,Bus
+N20,Victoria,6,25:16,27:09,sunday,Bus
+N22,Macdonald,6,25:44,27:09,sunday,Bus
+N24,Downtown/Lynn Valley,26,05:45,27:23,sunday,Bus
+N35,Hastings St,15,25:22,29:08,sunday,Bus
+N8,Fraser,6,25:30,27:09,sunday,Bus
+N9,Broadway-Lougheed,31,03:34,28:17,sunday,Bus
+R1,King George Blvd,182,04:31,25:04,sunday,Bus
+R2,Marine-Willingdon Drive,198,05:20,25:46,sunday,Bus
+R3,Lougheed Hwy,154,05:00,24:00,sunday,Bus
+R4,41st Avenue,191,05:00,25:04,sunday,Bus
+R5,Hastings St,172,04:44,25:42,sunday,Bus
+R6,Scott Road,190,05:54,25:02,sunday,Bus
+SeaBus,SeaBus,114,08:02,23:22,sunday,SeaBus
